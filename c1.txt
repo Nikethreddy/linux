@@ -1,0 +1,9 @@
+awk { print $9} /var/log/nginx/aceess.log
+# dynamic view processes & resource usage
+top 
+# ram & space
+free -h
+# list running proceeses
+ps -ef | grep java
+# system time 
+uptime
