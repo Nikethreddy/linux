@@ -7,3 +7,17 @@ free -h
 ps -ef | grep java
 # system time 
 uptime
+
+# space all mounted files
+df-h 
+nslookup website
+website /.rewdata
+website/.data
+
+# services & system logs
+# check - active , failed ,status 
+system status nginx
+system status < service -name>
+system status nginx
+# view system level logs for specific service
+journalctl -u nginx
